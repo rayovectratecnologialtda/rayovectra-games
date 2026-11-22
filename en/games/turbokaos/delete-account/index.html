@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101419">
-  <title>Request account deletion · TURBOKAOS · Rayovectra Games</title>
-  <meta name="description" content="Email us a deletion request. Include your player name and the email address linked to the game if you know it. If you used a private address to sign in, send the request from an address you can access. Rayovectra may verify account ownership before processing deletion.">
+  <title>Delete account · TURBOKAOS · Rayovectra Games</title>
+  <meta name="description" content="Sign in with the account you use in TURBOKAOS to verify your identity and delete your account.">
   <link rel="icon" href="/rayovectra-games/assets/rayovectra-icon.png" type="image/png">
   <link rel="canonical" href="https://rayovectratecnologialtda.github.io/rayovectra-games/en/games/turbokaos/delete-account/">
   <link rel="alternate" hreflang="pt-BR" href="https://rayovectratecnologialtda.github.io/rayovectra-games/jogos/turbokaos/excluir-conta/">
   <link rel="alternate" hreflang="en" href="https://rayovectratecnologialtda.github.io/rayovectra-games/en/games/turbokaos/delete-account/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rayovectra Games">
-  <meta property="og:title" content="Request account deletion · TURBOKAOS · Rayovectra Games">
-  <meta property="og:description" content="Email us a deletion request. Include your player name and the email address linked to the game if you know it. If you used a private address to sign in, send the request from an address you can access. Rayovectra may verify account ownership before processing deletion.">
+  <meta property="og:title" content="Delete account · TURBOKAOS · Rayovectra Games">
+  <meta property="og:description" content="Sign in with the account you use in TURBOKAOS to verify your identity and delete your account.">
   <meta property="og:url" content="https://rayovectratecnologialtda.github.io/rayovectra-games/en/games/turbokaos/delete-account/">
   <meta property="og:image" content="https://rayovectratecnologialtda.github.io/rayovectra-games/assets/turbo-cover.webp">
   <link rel="preload" href="/rayovectra-games/assets/barlow-condensed-800i.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,44 +37,54 @@
     </div>
   </header>
   <main id="content" tabindex="-1"><div class="wrap section page">
-    <div class="page-heading"><nav class="breadcrumb" aria-label="Breadcrumb">
+      <div class="page-heading"><nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="/rayovectra-games/en/#jogos">Games</a><span aria-hidden="true">/</span>
     <a href="/rayovectra-games/en/games/turbokaos/">TURBOKAOS</a><span aria-hidden="true">/</span>
     <span aria-current="page">Delete account</span>
-  </nav><h1>Request account deletion · TURBOKAOS</h1><p>Email us a deletion request. Include your player name and the email address linked to the game if you know it. If you used a private address to sign in, send the request from an address you can access. Rayovectra may verify account ownership before processing deletion.</p></div>
-    <div class="legal-grid">
+  </nav><h1>Delete account · TURBOKAOS</h1><p>Sign in with the account you use in TURBOKAOS to verify your identity and delete your account.</p></div>
+      
+    <div class="legal-grid tka-delete" data-lang="en">
       <article class="document">
-        <h2>Data associated with the account</h2>
-        <p>The account profile, player name, garage progress, items, coins, trophies, results and race times linked to your account.</p>
-        <p>Deletion closes access to the profile and can erase its progress, items and results. Uninstalling the game leaves the account on the server. Manage any active store subscription directly with the store.</p>
-        <h2>Retention and deletion</h2><p>Account and progression data are used while your account is active. When you request deletion, you can ask us to remove your profile and associated data. Records needed to comply with the law, document transactions or prevent fraud are kept for the relevant period. We will explain any records that must be kept and the applicable period when responding to your request.</p>
+        <h2 data-tka-copy="heading">Data that will be deleted</h2>
+        <p data-tka-copy="data">Your profile, player name, progress, garage, cars, powers, coins, cores, trophies, friendships and results linked to the account.</p>
+        <p class="tka-delete__warning" data-tka-copy="warning">Deletion is permanent. Account progress and items cannot be recovered.</p>
+        <p data-tka-copy="retention">Transaction records required to prevent duplicate use of purchases or comply with legal obligations may be retained without a link to the deleted account.</p>
+        <p class="small"><a href="https://support.apple.com/102571" target="_blank" rel="noopener noreferrer">Apple — Sign in with Apple</a></p>
       </article>
-      <aside class="contact-card">
-        <h2>Contact Rayovectra Games</h2>
-        <p class="contact-address">rayovectratecnologialtda@gmail.com</p>
-        <p>The button prepares a message for you to review and send in your email app.</p>
-        <p class="small">Keep passwords, verification codes and payment card details out of the message.</p>
-        <a class="button button--primary" href="mailto:rayovectratecnologialtda@gmail.com?subject=Account%20deletion%20request%20%C2%B7%20TURBOKAOS&amp;body=I%20am%20requesting%20deletion%20of%20my%20account%20and%20associated%20data.%0A%0APlayer%20name%20(if%20known)%3A%0AAccount%20email%20address%3A%0A"><span>Open email request</span><span class="arrow" aria-hidden="true">↗</span></a>
-        <details class="request-details">
-          <summary>Use webmail</summary>
-          <p>Open your email in the browser and use the details below.</p>
-          <dl>
-            <dt>Recipient</dt><dd>rayovectratecnologialtda@gmail.com</dd>
-            <dt>Subject</dt><dd>Account deletion request · TURBOKAOS</dd>
-            <dt>Message</dt><dd class="request-details__message">I am requesting deletion of my account and associated data.
-
-Player name (if known):
-Account email address:</dd>
-          </dl>
-        </details>
+      <aside class="contact-card" aria-labelledby="tka-delete-title">
+        <h2 id="tka-delete-title" data-tka-copy="signIn">Verify your identity</h2>
+        <div id="tka-sign-in" class="tka-delete__actions">
+          <button type="button" class="button button--secondary" data-provider="google" data-tka-copy="google" disabled>Sign in with Google</button>
+          <button type="button" class="button button--secondary" data-provider="apple" data-tka-copy="apple" disabled>Sign in with Apple</button>
+          <details>
+            <summary data-tka-copy="legacy">Legacy email account</summary>
+            <form id="tka-legacy" class="tka-delete__actions">
+              <label for="tka-email" data-tka-copy="email">Email</label>
+              <input id="tka-email" type="email" autocomplete="username" maxlength="254" required>
+              <label for="tka-password" data-tka-copy="password">Password</label>
+              <input id="tka-password" type="password" autocomplete="current-password" maxlength="128" required>
+              <button type="submit" class="button button--secondary" data-tka-copy="enter" disabled>Sign in</button>
+            </form>
+          </details>
+        </div>
+        <form id="tka-confirm" class="tka-delete__actions" hidden>
+          <p id="tka-identity" class="tka-delete__identity"></p>
+          <label class="tka-delete__check"><input id="tka-confirmed" type="checkbox" required> <span data-tka-copy="confirmation">I confirm that I want to permanently delete this account and lose its associated progress.</span></label>
+          <button id="tka-delete-button" type="submit" class="button tka-delete__danger" data-tka-copy="delete">Delete my account</button>
+          <button id="tka-cancel" type="button" class="button button--secondary" data-tka-copy="cancel">Cancel and switch account</button>
+        </form>
+        <p id="tka-status" role="status" aria-live="polite">Please wait…</p>
+        <noscript>Enable JavaScript to sign in and confirm deletion of your account.</noscript>
       </aside>
     </div>
-    <nav class="link-strip" aria-label="Support and account">
+    <link rel="stylesheet" href="/rayovectra-games/assets/tka-account-deletion.css">
+    <script type="module" src="/rayovectra-games/assets/tka-account-deletion.js"></script>
+      <nav class="link-strip" aria-label="Support and account">
     <a class="button button--secondary" href="/rayovectra-games/en/games/turbokaos/support/"><span>Support</span><span class="arrow" aria-hidden="true">↗</span></a>
     <a class="button button--secondary" href="/rayovectra-games/en/games/turbokaos/privacy/"><span>Privacy</span><span class="arrow" aria-hidden="true">↗</span></a>
     <a class="button button--secondary" href="/rayovectra-games/en/games/turbokaos/delete-account/"><span>Delete account</span><span class="arrow" aria-hidden="true">↗</span></a>
   </nav>
-  </div></main>
+    </div></main>
   <footer class="footer">
     <div class="wrap footer__inner">
       <div class="footer__brand"><a class="brand" href="/rayovectra-games/en/"><img src="/rayovectra-games/assets/rayovectra-games.png" width="600" height="128" alt="Rayovectra Games"></a><p>© 2026 Rayovectra Tecnologia LTDA</p></div>

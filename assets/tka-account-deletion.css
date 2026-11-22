@@ -1,0 +1,17 @@
+.tka-delete [hidden] { display: none !important; }
+.tka-delete__actions { display: grid; gap: 12px; }
+.tka-delete__actions .button { width: 100%; justify-content: center; text-align: center; }
+.tka-delete__actions input:not([type="checkbox"]) {
+  width: 100%; padding: 12px; border: 1px solid #465761;
+  border-radius: 8px; color: #eef8ff; background: #101b23; font: inherit;
+}
+.tka-delete__actions details { margin-top: 8px; padding: 8px 0; }
+.tka-delete__actions details form { padding-top: 12px; }
+.tka-delete__warning { color: #ffb8ad; font-weight: 700; }
+.tka-delete__identity { overflow-wrap: anywhere; padding: 12px; background: #131d26; border-radius: 8px; }
+.tka-delete__check { display: flex; align-items: start; gap: 10px; }
+.tka-delete__check input { width: 20px; height: 20px; flex: 0 0 auto; }
+.tka-delete__danger { background: #a72e39; color: #fff; border-color: #ec7b85; }
+.tka-delete__danger:hover { background: #bc3743; }
+.tka-delete button:disabled { opacity: .55; cursor: wait; }
+.tka-delete #tka-status { min-height: 2em; white-space: pre-line; }
