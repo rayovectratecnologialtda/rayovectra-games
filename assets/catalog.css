@@ -1,0 +1,420 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./cormorant-garamond-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+.launch-hero {
+  --launch-base: #0b1218;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 44% 12%, #132b31 0%, var(--launch-base) 58%, #090f15 100%);
+  border-bottom: 1px solid #32464a;
+}
+
+.launch-hero__art {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 38%;
+  clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.launch-hero__art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 56% 55%;
+}
+
+.launch-hero__art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0b141ceb, #0b141c28 32%, transparent 56%),
+    linear-gradient(0deg, #0a111b66, transparent 30%);
+}
+
+.launch-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--lime), #62ba915c 39%, transparent 67%);
+}
+
+.launch-hero__inner {
+  display: flex;
+  align-items: center;
+  min-height: clamp(34rem, 47vw, 42rem);
+  padding-block: clamp(2.5rem, 5vw, 5.2rem);
+}
+
+.launch-hero__copy {
+  width: min(52%, 39rem);
+  padding-right: 1rem;
+}
+
+.catalog-kicker {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--catalog-accent, var(--lime));
+  font-size: .79rem;
+  font-weight: 700;
+  letter-spacing: .115em;
+  line-height: 1.45;
+  text-transform: uppercase;
+}
+
+.launch-hero__title {
+  color: #f8f9f2;
+  font-size: clamp(4.7rem, 8.2vw, 9rem);
+  margin: .16em 0 .23em -.025em;
+  line-height: .79;
+  letter-spacing: -.013em;
+  text-shadow: 0 .16em .38em #03060a50;
+  white-space: nowrap;
+}
+
+.launch-hero__title span { color: var(--amber); }
+
+.launch-hero__summary,
+.catalog-game__summary {
+  max-width: 25ch;
+  color: var(--paper);
+  font: italic 800 clamp(1.85rem, 3.2vw, 3.05rem)/.99 var(--display);
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.launch-hero__description,
+.catalog-game__description {
+  max-width: 48ch;
+  margin-top: 1rem;
+  color: #c7d2d7;
+  font-size: clamp(1rem, 1.35vw, 1.12rem);
+  line-height: 1.65;
+}
+
+.launch-hero__downloads { margin-top: clamp(1.35rem, 3vw, 2.35rem); }
+
+.launch-hero__downloads .catalog-kicker { color: #e3ebed; }
+
+.store-badges {
+  --badge-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem .72rem;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  border-radius: 7px;
+  transition: filter .2s, transform .2s;
+}
+
+.store-badge:hover {
+  filter: brightness(1.16);
+  transform: translateY(-2px);
+}
+
+.store-badge img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: var(--badge-height);
+}
+
+.store-badge--google img { height: calc(var(--badge-height) * 1.31); }
+
+.catalog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.35rem;
+  margin-top: .75rem;
+}
+
+.catalog-text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #eef4f5;
+  font-size: .94rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: #879a9bb0;
+  text-underline-offset: .32em;
+}
+
+.catalog-text-link:hover { color: var(--catalog-accent, var(--lime)); }
+
+.catalog-section { padding-block: clamp(2.45rem, 6.4vw, 5rem) 0; }
+
+.catalog-section--upcoming {
+  padding-block: clamp(2.4rem, 5.5vw, 4.8rem) clamp(3.4rem, 7vw, 6.25rem);
+}
+
+.catalog-heading {
+  display: flex;
+  align-items: center;
+  gap: clamp(.9rem, 2.2vw, 1.8rem);
+  margin-bottom: clamp(1.2rem, 2.7vw, 2rem);
+}
+
+.catalog-heading h2 { font-size: clamp(2.7rem, 5vw, 5.1rem); }
+
+.catalog-heading::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, #4f6269, #1c272b);
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.3vw, 2rem);
+}
+
+.catalog-grid--upcoming { grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr); }
+
+.catalog-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #34424d;
+  border-radius: 13px;
+  background: #121a22;
+  box-shadow: 0 .9rem 2.3rem #04080c50;
+}
+
+.catalog-card:focus-within, .catalog-card:hover { border-color: var(--catalog-accent, #778284); }
+
+.catalog-card--unjam, .catalog-game--unjam { --catalog-accent: #bfe867; }
+.catalog-card--multi-games-vectra, .catalog-game--multi-games-vectra { --catalog-accent: #a2c7ff; }
+.catalog-card--vespera, .catalog-game--vespera { --catalog-accent: #e9bf83; }
+.catalog-card--iron-carnage { --catalog-accent: var(--amber); }
+
+.catalog-card__art {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 2.08 / 1;
+  border-radius: 12px 12px 0 0;
+  background-color: #0b1218;
+}
+
+.catalog-grid--upcoming .catalog-card__art {
+  aspect-ratio: auto;
+  height: clamp(11rem, 22vw, 22rem);
+}
+
+.cover-image, .catalog-card__art .scene__background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.catalog-card__art img { transition: transform .3s ease; }
+.catalog-card__art:hover img { transform: scale(1.035); }
+.catalog-card--multi-games-vectra .cover-image { object-position: 63% 47%; }
+.catalog-card--vespera .cover-image { object-position: 62% 51%; }
+.catalog-card--iron-carnage .scene__vehicle { width: 68%; bottom: -11%; }
+
+.cover-mark {
+  position: absolute;
+  z-index: 1;
+  width: min(62%, 24rem);
+  height: auto;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  filter: drop-shadow(0 .32rem .65rem #061405b3);
+}
+
+.catalog-card--unjam .catalog-card__art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 48%, transparent 20%, #0716083a 82%);
+}
+
+.catalog-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.05rem, 2.55vw, 1.85rem);
+  border-top: 1px solid #a7c6c121;
+  background: linear-gradient(147deg, #18242b, #121a22 65%);
+  border-radius: 0 0 12px 12px;
+}
+
+.catalog-card__heading { display: flex; align-items: center; gap: .9rem; }
+
+.catalog-card__heading img {
+  width: 3.45rem;
+  height: 3.45rem;
+  flex-shrink: 0;
+  border: 1px solid #f5ffff33;
+  border-radius: 13px;
+  box-shadow: 0 .45rem .9rem #070b1266;
+}
+
+.catalog-card__heading h3 {
+  margin-top: .18rem;
+  font-size: clamp(1.8rem, 3.5vw, 3.05rem);
+}
+
+.catalog-card__heading a:hover { color: var(--catalog-accent, var(--lime)); }
+.catalog-card__summary { color: #cad4d9; padding-block: .75rem .85rem; }
+.catalog-card .store-badges, .catalog-card .catalog-text-link { margin-top: auto; }
+.catalog-card .store-badges { --badge-height: 2.53rem; }
+
+.catalog-card--vespera .catalog-card__heading h3 {
+  font: 600 clamp(2.35rem, 4.9vw, 4rem)/.9 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: .065em;
+  margin-top: .4rem;
+}
+
+.catalog-game {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #0c161e;
+  border-bottom: 1px solid #3b484e;
+}
+
+.catalog-game--unjam { background: #101e16; }
+.catalog-game--multi-games-vectra { background: #10162b; }
+.catalog-game--vespera { background: #191916; }
+
+.catalog-game__art {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 34%;
+  overflow: hidden;
+}
+
+.catalog-game__art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0c161e, #0c161e22 43%, transparent 75%),
+    linear-gradient(0deg, #0b1018aa, transparent 45%);
+}
+
+.catalog-game--unjam .catalog-game__art::after {
+  background: linear-gradient(90deg, #101e16, transparent 42%), linear-gradient(0deg, #101e16cc, transparent 43%);
+}
+
+.catalog-game--multi-games-vectra .catalog-game__art::after {
+  background: linear-gradient(90deg, #10162b, transparent 44%), linear-gradient(0deg, #10162baa, transparent 43%);
+}
+
+.catalog-game--vespera .catalog-game__art { inset-inline-start: 20%; }
+.catalog-game--vespera .cover-image { object-position: 62% 53%; }
+
+.catalog-game--vespera .catalog-game__art::after {
+  background: linear-gradient(90deg, #191916, #1919168f 32%, transparent 69%), linear-gradient(0deg, #19191680, transparent 32%);
+}
+
+.catalog-game__art .cover-mark { left: 59%; width: min(66%, 31rem); }
+
+.catalog-game__inner {
+  min-height: clamp(31rem, 44vw, 42rem);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(2.85rem, 7vw, 5.4rem);
+}
+
+.catalog-game__copy { width: min(49%, 36rem); }
+
+.catalog-game__copy h1 {
+  margin-block: .17em .26em;
+  font-size: clamp(3.8rem, 8.6vw, 8.2rem);
+  line-height: .83;
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+
+.catalog-game__downloads { margin-top: 1.25rem; }
+.catalog-game--vespera .catalog-game__copy h1 {
+  font: 600 clamp(4rem, 8.3vw, 8rem)/.83 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: .07em;
+  color: #fff4e1;
+}
+
+.catalog-game--vespera .catalog-game__summary {
+  font: 600 clamp(1.65rem, 3.35vw, 2.65rem)/1.05 "Cormorant Garamond", Georgia, serif;
+  text-transform: none;
+}
+
+.gallery--releases { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery--releases figure img { aspect-ratio: 2 / 1; object-fit: contain; background: #10171e; }
+.gallery--windows { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.gallery--portrait {
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 16rem));
+  justify-content: center;
+}
+
+.gallery--portrait figure img {
+  aspect-ratio: 370 / 802;
+  height: auto;
+  object-fit: contain;
+  background: #10171e;
+}
+
+@media (min-width: 62rem) {
+  .launch-hero__art { inset-inline-start: 37%; }
+  .launch-hero__copy { padding-right: 1.8rem; }
+}
+
+@media (max-width: 58rem) {
+  .gallery--releases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 50rem) {
+  .launch-hero, .catalog-game { display: flex; flex-direction: column; }
+  .launch-hero__art, .catalog-game__art, .catalog-game--vespera .catalog-game__art {
+    position: relative;
+    inset: auto;
+    clip-path: none;
+    aspect-ratio: 1.68 / 1;
+  }
+  .launch-hero__art img { object-position: 53% 56%; }
+  .launch-hero__art::after { background: linear-gradient(0deg, var(--launch-base) 0, transparent 45%); }
+  .catalog-game__art::after { background: linear-gradient(0deg, #0c161e 0, transparent 45%); }
+  .catalog-game--unjam .catalog-game__art::after { background: linear-gradient(0deg, #101e16 0, transparent 45%); }
+  .catalog-game--multi-games-vectra .catalog-game__art::after { background: linear-gradient(0deg, #10162b 0, transparent 45%); }
+  .catalog-game--vespera .catalog-game__art::after { background: linear-gradient(0deg, #191916 0, transparent 45%); }
+  .catalog-game__art .cover-mark { left: 50%; }
+  .launch-hero__inner, .catalog-game__inner { min-height: auto; margin-top: -1.35rem; padding-block: 0 2.2rem; }
+  .launch-hero__copy, .catalog-game__copy { width: 100%; padding-right: 0; }
+  .launch-hero__title { font-size: clamp(3.5rem, 13vw, 7.6rem); }
+  .launch-hero__summary, .catalog-game__summary { font-size: clamp(1.8rem, 5vw, 2.55rem); }
+  .catalog-game__copy h1 { font-size: clamp(3.6rem, 10vw, 6rem); }
+  .catalog-game--vespera .catalog-game__copy h1 { font-size: clamp(3.3rem, 11vw, 6rem); }
+}
+
+@media (max-width: 42rem) {
+  .catalog-grid, .catalog-grid--upcoming { grid-template-columns: 1fr; }
+  .catalog-grid--upcoming .catalog-card__art { height: auto; aspect-ratio: 1.85 / 1; }
+  .catalog-heading { align-items: center; }
+  .gallery--releases, .gallery--windows { grid-template-columns: 1fr; }
+  .gallery--portrait { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery--portrait figcaption { font-size: .83rem; }
+}
+
+@media (max-width: 22rem) {
+  .launch-hero__title { font-size: clamp(2.85rem, 13vw, 3.4rem); }
+  .catalog-card__heading { gap: .6rem; }
+}
